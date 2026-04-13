@@ -9,7 +9,7 @@
 		"dockerfile": "../Dockerfile"
 	},
 	"features": {
-		"ghcr.io/devcontainers/features/powershell:1": {}
+		"ghcr.io/devcontainers/features/powershell:2": {}
 	}
 
 	// Features to add to the dev container. More info: https://containers.dev/features.
